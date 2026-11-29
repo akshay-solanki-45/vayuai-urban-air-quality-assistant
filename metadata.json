@@ -1,0 +1,6 @@
+{
+  "name": "VayuAI — Personal Air Intelligence Platform",
+  "description": "Breathe smarter. Live better. Real-time air quality intelligence, hourly activity planning, family precautions, and grounded Gemini AI air guidance.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
